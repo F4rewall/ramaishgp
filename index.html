@@ -217,7 +217,12 @@
       </div>
       <input id="admBusca" placeholder="Filtrar na lista..." style="border:1px solid var(--border);border-radius:12px;padding:10px 12px;font-size:.9rem;outline:none">
       <div class="adm-list" id="admLista"></div>
-      <div class="hint">Salvar é automático (localStorage). Para que todos vejam, exporte e publique no GitHub Pages.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-primary" onclick="publicarSite()" id="btnPublicar">Salvar no site (GitHub)</button>
+        <button class="btn btn-ghost" onclick="limparToken()" title="Limpar token salvo">Limpar token</button>
+      </div>
+      <div class="field"><label>GitHub Token (salvo localmente)</label><input id="ghToken" type="password" placeholder="ghp_... ou gho_..." oninput="localStorage.setItem(GH_KEY,this.value)"></div>
+      <div class="hint">Instantâneo fica salvo no cache (localStorage). Clique em "Salvar no site" para publicar no GitHub e todos verem. Token fica salvo só neste navegador.</div>
     </div>
   </div>
 </div>
@@ -402,14 +407,49 @@ const DADOS_PADRAO = [
 
 function getIcon(cat){ return "☎"; }
 const STORAGE_KEY="ramaishgp_dados_v1";
+const GH_KEY="ramaishgp_gh_token";
 const SENHA_ADM="456258";
-let dados;
-try{
-  const salvo=localStorage.getItem(STORAGE_KEY);
-  dados = salvo ? JSON.parse(salvo) : DADOS_PADRAO.slice();
-  if(!Array.isArray(dados) || dados.length===0) dados=DADOS_PADRAO.slice();
-}catch(e){ dados=DADOS_PADRAO.slice(); }
-function persistir(){ localStorage.setItem(STORAGE_KEY, JSON.stringify(dados)); }
+const GH_OWNER="F4rewall";
+const GH_REPO="ramaishgp";
+const GH_PATH="dados.json";
+let dados = DADOS_PADRAO.slice();
+let dadosCarregadosDoSite=false;
+async function carregarDoSite(){
+  try{
+    const r=await fetch('dados.json?t='+Date.now(), {cache:'no-store'});
+    if(r.ok){
+      const j=await r.json();
+      if(Array.isArray(j) && j.length>0){ dados=j; dadosCarregadosDoSite=true; localStorage.setItem(STORAGE_KEY, JSON.stringify(dados)); render(); }
+    }
+  }catch(e){}
+  // fallback: se não carregou do site, tenta cache local
+  if(!dadosCarregadosDoSite){
+    try{
+      const salvo=localStorage.getItem(STORAGE_KEY);
+      if(salvo){ const c=JSON.parse(salvo); if(Array.isArray(c)&&c.length>0) dados=c; }
+    }catch(e){}
+    render();
+  }
+}
+function persistirLocal(){ try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(dados)); }catch(e){} }
+async function salvarNoSite(mensagem){
+  const token=(localStorage.getItem(GH_KEY)||'').trim() || prompt('Cole seu GitHub Personal Access Token (com permissão repo) para salvar no site:');
+  if(!token){ showToast('Cancelado - sem token'); return false; }
+  localStorage.setItem(GH_KEY, token);
+  const api=`https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_PATH}`;
+  const b64= b=> btoa(unescape(encodeURIComponent(b)));
+  try{
+    showToast('Publicando no site...');
+    let sha=null;
+    const getR=await fetch(api, {headers:{Accept:'application/vnd.github+json', Authorization:`Bearer ${token}`}});
+    if(getR.ok){ const j=await getR.json(); sha=j.sha; }
+    const content=b64(JSON.stringify(dados,null,2));
+    const putR=await fetch(api, {method:'PUT', headers:{Accept:'application/vnd.github+json', Authorization:`Bearer ${token}`, 'Content-Type':'application/json'}, body: JSON.stringify({message: mensagem||'atualiza ramais via ADM', content, sha})});
+    if(!putR.ok){ const t=await putR.text(); throw new Error(t); }
+    showToast('Salvo no site! Atualizando em ~30s');
+    return true;
+  }catch(e){ console.error(e); showToast('Falha ao salvar no site'); alert('Erro ao salvar no site: '+e.message+'\nVerifique o token.'); return false; }
+}
 
 const grid=document.getElementById('grid');
 const q=document.getElementById('q');
@@ -513,10 +553,15 @@ function salvarForm(){
   const fone=document.getElementById('fFone').value.trim();
   const cat=document.getElementById('fCat').value.trim();
   if(!setor || !fone){ showToast('Preencha setor e número'); return; }
-  if(editIndex>=0){ dados[editIndex]={setor,fone,cat}; showToast('Alterado com sucesso'); }
-  else { dados.unshift({setor,fone,cat}); showToast('Adicionado com sucesso'); }
-  persistir(); render(); renderAdmLista(); cancelarEdicao();
+  if(editIndex>=0){ dados[editIndex]={setor,fone,cat}; showToast('Alterado (cache)'); }
+  else { dados.unshift({setor,fone,cat}); showToast('Adicionado (cache)'); }
+  persistirLocal(); render(); renderAdmLista(); cancelarEdicao();
 }
+async function publicarSite(){
+  const ok=await salvarNoSite('atualiza ramais via ADM');
+  if(ok) setTimeout(()=> location.reload(), 1500);
+}
+function limparToken(){ localStorage.removeItem(GH_KEY); document.getElementById('ghToken').value=''; showToast('Token limpo'); }
 function editar(idx){
   editIndex=idx;
   const d=dados[idx];
@@ -539,17 +584,20 @@ function cancelarEdicao(){
 function remover(idx){
   if(!confirm('Remover "'+dados[idx].setor+'" ?')) return;
   dados.splice(idx,1);
-  persistir(); render(); renderAdmLista(); showToast('Removido');
+  persistirLocal(); render(); renderAdmLista(); showToast('Removido (cache)');
   if(editIndex===idx) cancelarEdicao();
 }
 function resetarDados(){
   if(!confirm('Resetar todos os ramais para o padrão original?')) return;
   dados=DADOS_PADRAO.slice();
   localStorage.removeItem(STORAGE_KEY);
-  persistir(); render(); renderAdmLista(); showToast('Resetado ao padrão');
+  persistirLocal(); render(); renderAdmLista(); showToast('Resetado ao padrão (cache)');
 }
+function abrirAdm(){ admOverlay.classList.add('open'); renderAdmLista(); const t=localStorage.getItem(GH_KEY)||''; const el=document.getElementById('ghToken'); if(el) el.value=t; }
 
-render();
+// inicializa carregando do site
+carregarDoSite();
+
 </script>
 </body>
 </html>

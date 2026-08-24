@@ -1,0 +1,862 @@
+[
+  {
+    "setor": "ACOLHIMENTO CLASSIFICAÇÃO DE RISCO - ALA PEDIÁTRICA",
+    "fone": "3027.5219",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "AMBULATÓRIO DE PEDIATRIA",
+    "fone": "3027.5256",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "CIRURGIA ELETIVA - PEDIATRIA",
+    "fone": "3027.5320",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "COORDENAÇÃO DE ENFERMAGEM - PEDIATRIA",
+    "fone": "3027.4713",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "ELETROENCEFALOGRAMA",
+    "fone": "3027.4739",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "ESCRITURÁRIOS - PS PEDIÁTRICO",
+    "fone": "3027.5203",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "FARMÁCIA - PS PEDIÁTRICO",
+    "fone": "3027.5217",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "INTERNAÇÃO - POSTO DE ENFERMAGEM",
+    "fone": "3027.5308",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "INTERNAÇÃO - PRESCRIÇÃO MÉDICA",
+    "fone": "3027.5307",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "RECEPÇÃO PS PEDIÁTRICO",
+    "fone": "3027.5200",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "RX - PS PEDIÁTRICO",
+    "fone": "3027.5218",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "SALA VERDE 1 - PS",
+    "fone": "3027.5321",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "SALA VERDE 2 - PS",
+    "fone": "3027.5269",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "SALA VERDE 3 - PS",
+    "fone": "3027.5257",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "SALA VERMELHA / AMARELA - PS",
+    "fone": "3027.5267",
+    "cat": "ALA PEDIÁTRICA"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – AMBULATÓRIO PEDIÁTRICO",
+    "fone": "3027.4710",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL - INTERNAÇÃO PEDIÁTRICA",
+    "fone": "3027.5311",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL - PS (ALTA RESPONSÁVEL)",
+    "fone": "3027.5266",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL - OBSERVAÇÕES",
+    "fone": "3027.5202",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "ULTRASSONOGRAFIA",
+    "fone": "3027.5265",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "ADMISSÃO E ALTA",
+    "fone": "3027.5304 / 3027.5310",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "AGENCIA TRANSFUSIONAL",
+    "fone": "3027.5315",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "ALMOXARIFADO",
+    "fone": "3027.5276",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "AMBULATÓRIO ESPECIALIDADES ADULTO - AGENDAMENTO",
+    "fone": "3027.5240",
+    "cat": "AMBULATÓRIO"
+  },
+  {
+    "setor": "AMBULATÓRIO ESPECIALIDADES ADULTO - CENTRO DE INFUSÃO",
+    "fone": "3027.5204",
+    "cat": "AMBULATÓRIO"
+  },
+  {
+    "setor": "AMBULATÓRIO ESPECIALIDADES ADULTO - COORD ENFERMAGEM",
+    "fone": "3027.5206",
+    "cat": "AMBULATÓRIO"
+  },
+  {
+    "setor": "AMBULATÓRIO ESPECIALIDADES ADULTO - RECEPÇÃO",
+    "fone": "3027.4738",
+    "cat": "AMBULATÓRIO"
+  },
+  {
+    "setor": "AMBULATÓRIO ONCOLOGIA - UNACON",
+    "fone": "3027.5290",
+    "cat": "ONCOLOGIA"
+  },
+  {
+    "setor": "ASSESSORIA DE IMPRENSA",
+    "fone": "3027.4712",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "ASSESSORIA JURÍDICA",
+    "fone": "3027.5299",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "BANCO DE OLHOS - BOTO",
+    "fone": "3027.5236",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "BIOPSIA (NECROTÉRIO)",
+    "fone": "3027.5282",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "CIHDOTT",
+    "fone": "3027.4707",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "CIRURGIA ELETIVA - ADULTO",
+    "fone": "3027.5319",
+    "cat": "CENTRO CIRÚRGICO"
+  },
+  {
+    "setor": "CENTRO CIRÚRGICO",
+    "fone": "3027.5317",
+    "cat": "CENTRO CIRÚRGICO"
+  },
+  {
+    "setor": "CENTRO CIRÚRGICO - RPA",
+    "fone": "3027.5316",
+    "cat": "CENTRO CIRÚRGICO"
+  },
+  {
+    "setor": "CENTRO CIRÚRGICO - COORDENAÇÃO",
+    "fone": "3027.4704",
+    "cat": "CENTRO CIRÚRGICO"
+  },
+  {
+    "setor": "CCIH / SCIRAS",
+    "fone": "3027.5234",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "COMISSÃO DE ÓBITO",
+    "fone": "3027.5284",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "COMPRAS",
+    "fone": "3027.5287",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "COZINHA - PRODUÇÃO",
+    "fone": "3027.5289",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "COZINHA - NUTRICIONISTAS",
+    "fone": "3027.4698",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "CPD",
+    "fone": "3027.5205",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "CUIDADOS PALIATIVOS",
+    "fone": "3027.5268",
+    "cat": "ASSISTÊNCIA"
+  },
+  {
+    "setor": "DIRETORIA - SECRETÁRIAS",
+    "fone": "3027.5300",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "ESCRITÓRIO DA QUALIDADE",
+    "fone": "3027.4411",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "ENGENHARIA CLÍNICA - PLANTONISTAS",
+    "fone": "3027.4702",
+    "cat": "ENGENHARIA"
+  },
+  {
+    "setor": "ENGENHARIA CLÍNICA - COORDENAÇÃO",
+    "fone": "3027.5220",
+    "cat": "ENGENHARIA"
+  },
+  {
+    "setor": "ESCRITURÁRIOS – PS ADULTO",
+    "fone": "3027.5197",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "ESCRITURÁRIOS – 1º PISO",
+    "fone": "3027.4703",
+    "cat": "ESCRITURÁRIOS"
+  },
+  {
+    "setor": "ESCRITURÁRIOS – 2º PISO",
+    "fone": "3027.4695",
+    "cat": "ESCRITURÁRIOS"
+  },
+  {
+    "setor": "ESCRITURÁRIOS – 3º PISO",
+    "fone": "3027.4699",
+    "cat": "ESCRITURÁRIOS"
+  },
+  {
+    "setor": "ESCRITURÁRIOS – 4º PISO",
+    "fone": "3027.5207",
+    "cat": "ESCRITURÁRIOS"
+  },
+  {
+    "setor": "FATURAMENTO",
+    "fone": "3027.5294",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "FINANCEIRO",
+    "fone": "3027.5297",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "FONOAUDIOLOGIA",
+    "fone": "3027.4697",
+    "cat": "ASSISTÊNCIA"
+  },
+  {
+    "setor": "FARMÁCIA - CAF",
+    "fone": "3027.5275",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA - 1º PISO",
+    "fone": "3027.5306",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA - 3º PISO",
+    "fone": "3027.5243",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA – 4º PISO",
+    "fone": "3027.5270",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA – CENTRO CIRÚRGICO",
+    "fone": "3027.4692",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA – ONCOLOGIA (UNACON)",
+    "fone": "3027.5285",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA – PS ADULTO",
+    "fone": "3027.5322",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA – HEMODIÁLISE/RETAGUARDA",
+    "fone": "3027.4407",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "FARMÁCIA UIR/UAVC/PO-GP",
+    "fone": "3027.5283",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "GESTÃO DE CONTRATOS",
+    "fone": "3027.4723",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "HEMODIÁLISE",
+    "fone": "3027.5263",
+    "cat": "HEMODIÁLISE"
+  },
+  {
+    "setor": "HEMODINÂMICA",
+    "fone": "3027.5248 / 3027.5249",
+    "cat": "HEMODINÂMICA"
+  },
+  {
+    "setor": "HEMOCENTRO – RECEPÇÃO",
+    "fone": "3027.5221",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – AMBULATÓRIO (RESSARCIMENTO)",
+    "fone": "3027.5225",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – CAPTAÇÃO",
+    "fone": "3027.5222",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – SALA DO AMBULATÓRIO",
+    "fone": "3027.5237",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – AMBULATÓRIO HEMATO RECEPÇÃO",
+    "fone": "3027.5223",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – AMBULATÓRIO ADMINISTRATIVO",
+    "fone": "3027.5224",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – CONSULTÓRIO",
+    "fone": "3027.5242",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – UNIDADE DE COLETA",
+    "fone": "3027.5235",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – SERVIÇO SOCIAL",
+    "fone": "3027.5286",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – SALA DE ENFERMAGEM",
+    "fone": "3027.5288",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HEMOCENTRO – ODONTOLOGIA",
+    "fone": "3027.5238",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "HOTELARIA",
+    "fone": "3027.4680",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "HUMANIZAÇÃO – SERVIÇO VOLUNTÁRIO E CAPELANIA",
+    "fone": "3027.5649",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "ENDOSCOPIA",
+    "fone": "3027.5642",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "LAUDOS - IMAGENOLOGIA",
+    "fone": "3027.5252",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "RECEPÇÃO - IMAGENOLOGIA",
+    "fone": "3027.5245 / 3027.5246",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "RECEPÇÃO – COORDENAÇÃO IMAGENOLOGIA",
+    "fone": "3027.5247",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "RESSONÂNCIA",
+    "fone": "3027.5251",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "RX – PS ADULTO",
+    "fone": "3027.5324",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "TOMOGRAFIA 1 – (NIR)",
+    "fone": "3027.5279",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "TOMOGRAFIA 2",
+    "fone": "3027.4406",
+    "cat": "IMAGENOLOGIA"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA C",
+    "fone": "3027.5314",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA EF (NEUROLOGIA)",
+    "fone": "3027.5264",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA G (CLÍNICA MÉDICA)",
+    "fone": "3027.5215",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA H (CLÍNICA MÉDICA)",
+    "fone": "3027.5216",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA I (ORTOPEDIA)",
+    "fone": "3027.5214",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA J (ORTOPEDIA)",
+    "fone": "3027.5213",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA K (ORTOPEDIA)",
+    "fone": "3027.5211",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA L (ORTOPEDIA)",
+    "fone": "3027.5212",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA M (ONCOLOGIA)",
+    "fone": "3027.5210",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA N (NEFROLOGIA)",
+    "fone": "3027.5271",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA O (ESPECIALIDADES)",
+    "fone": "3027.5208",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA P (ESPECIALIDADES)",
+    "fone": "3027.5209",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA PSIQUIÁTRICA (MASCULINA)",
+    "fone": "3027.5313",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "UNIDADE DE INTERNAÇÃO – ALA PSIQUIÁTRICA (FEMININA)",
+    "fone": "3027.5312",
+    "cat": "INTERNAÇÃO"
+  },
+  {
+    "setor": "LABORATÓRIO",
+    "fone": "3027.5231 / 3027.5281",
+    "cat": "LABORATÓRIO"
+  },
+  {
+    "setor": "LACTÁRIO",
+    "fone": "3027.5291",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "LAVANDERIA",
+    "fone": "3027.5255",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "LIMPEZA E HIGIENIZAÇÃO – LÍDERES PLANTONISTAS",
+    "fone": "3027.5261",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "MANUTENÇÃO PREDIAL – ADMINISTRATIVO",
+    "fone": "3027.4737",
+    "cat": "MANUTENÇÃO"
+  },
+  {
+    "setor": "MANUTENÇÃO PREDIAL – AUTOMAÇÃO",
+    "fone": "3027.4690",
+    "cat": "MANUTENÇÃO"
+  },
+  {
+    "setor": "MANUTENÇÃO PREDIAL – COORDENAÇÃO/FISCAL",
+    "fone": "3027.5280",
+    "cat": "MANUTENÇÃO"
+  },
+  {
+    "setor": "MANUTENÇÃO PREDIAL – PLANTONISTAS",
+    "fone": "3027.5254",
+    "cat": "MANUTENÇÃO"
+  },
+  {
+    "setor": "NASST",
+    "fone": "3027.4681",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "NASST – SERVIÇO SOCIAL E DIVERSIDADE",
+    "fone": "3027.5470",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "NEP",
+    "fone": "3027.5318",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "NÚCLEO DE CUSTOS",
+    "fone": "3027.4712",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "NIR ENFERMAGEM",
+    "fone": "3027.5278",
+    "cat": "NIR"
+  },
+  {
+    "setor": "NIR – SERVIÇO SOCIAL",
+    "fone": "3027.5250",
+    "cat": "NIR"
+  },
+  {
+    "setor": "NÚCLEO SEGURANÇA DO PACIENTE E VIGILÂNCIA DE RISCO",
+    "fone": "3027.5258",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "NÚCLEO VIGILÂNCIA EPIDEMIOLÓGICA",
+    "fone": "3027.5228",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "NUTRIÇÃO CLÍNICA",
+    "fone": "3027.5272",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "OPME",
+    "fone": "3027.5253",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "ORTOPEDIA – COORDENAÇÃO",
+    "fone": "3027.5273",
+    "cat": "ORTOPEDIA"
+  },
+  {
+    "setor": "OUVIDORIA",
+    "fone": "3027.5227",
+    "cat": "OUVIDORIA"
+  },
+  {
+    "setor": "OUVIDORIA (SECRETARIA DE ESTADO DA SAÚDE)",
+    "fone": "3027.4340",
+    "cat": "OUVIDORIA"
+  },
+  {
+    "setor": "ACOLHIMENTO – UNACON (ONCOLOGIA)",
+    "fone": "3027.5290",
+    "cat": "ONCOLOGIA"
+  },
+  {
+    "setor": "FARMÁCIA – UNACON",
+    "fone": "3027.5285",
+    "cat": "ONCOLOGIA"
+  },
+  {
+    "setor": "QUIMIOTERAPIA – UNACON",
+    "fone": "3027.4736",
+    "cat": "ONCOLOGIA"
+  },
+  {
+    "setor": "RHC – UNACON",
+    "fone": "3027.4679",
+    "cat": "ONCOLOGIA"
+  },
+  {
+    "setor": "PATRIMÔNIO",
+    "fone": "3027.5220",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "PORTARIAS – COORDENAÇÃO (CONTROLE DE ACESSO)",
+    "fone": "3027.4682",
+    "cat": "PORTARIA"
+  },
+  {
+    "setor": "PÓS OPERATÓRIO DE ALTA COMPLEXIDADE",
+    "fone": "3027.5201",
+    "cat": "CENTRO CIRÚRGICO"
+  },
+  {
+    "setor": "PSICOLOGIA – CONSULTÓRIO NUAVE",
+    "fone": "3027.4409",
+    "cat": "PSICOLOGIA"
+  },
+  {
+    "setor": "PSICOLOGIA – PS ADULTO",
+    "fone": "3027.4677",
+    "cat": "PSICOLOGIA"
+  },
+  {
+    "setor": "PSICOLOGIA – 4º PISO",
+    "fone": "3027.5226",
+    "cat": "PSICOLOGIA"
+  },
+  {
+    "setor": "ACOLHIMENTO CLASSIFICAÇÃO DE RISCO - PS ADULTO",
+    "fone": "3027.4696",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "CONSULTÓRIO - PS ADULTO",
+    "fone": "3027.4711",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "COORDENAÇÃO DE ENFERMAGEM - PS ADULTO",
+    "fone": "3027.5230",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "FARMÁCIA - PS ADULTO",
+    "fone": "3027.5322",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "FARMÁCIA – UIR/UAVC/POAC",
+    "fone": "3027.5283",
+    "cat": "FARMÁCIA"
+  },
+  {
+    "setor": "PORTARIA - PS ADULTO",
+    "fone": "3027.4400",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "RECEPÇÃO - PS ADULTO",
+    "fone": "3027.4694",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "RETAGUARDA - PS ADULTO",
+    "fone": "3027.5326",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "SALA DE MEDICAÇÃO – I - PS ADULTO",
+    "fone": "3027.4709",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "SALA DE MEDICAÇÃO – II - PS ADULTO",
+    "fone": "3027.4708",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "SALA DE MEDICAÇÃO – III - PS ADULTO",
+    "fone": "3027.5232",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "UAVC - PS ADULTO",
+    "fone": "3027.5302",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "UIR - PS ADULTO",
+    "fone": "3027.5277",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "SALA AMARELA - PS ADULTO",
+    "fone": "3027.5233",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "SALA VERMELHA - PS ADULTO",
+    "fone": "3027.5229",
+    "cat": "PS ADULTO"
+  },
+  {
+    "setor": "RH",
+    "fone": "3027.5292 / 3027.5296 / 3027.5298",
+    "cat": "RH"
+  },
+  {
+    "setor": "ROUPARIA",
+    "fone": "3027.5255",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "RECEPÇÃO – ADMINISTRAÇÃO",
+    "fone": "3027.5323",
+    "cat": "RECEPÇÃO"
+  },
+  {
+    "setor": "RECEPÇÃO – AMBULATÓRIO ADULTO",
+    "fone": "3027.4738",
+    "cat": "RECEPÇÃO"
+  },
+  {
+    "setor": "RECEPÇÃO – INTERNAÇÃO TÉRREO",
+    "fone": "3027.5199",
+    "cat": "RECEPÇÃO"
+  },
+  {
+    "setor": "SAD/EMAD",
+    "fone": "3027.5259",
+    "cat": "ASSISTÊNCIA"
+  },
+  {
+    "setor": "SAME",
+    "fone": "3027.5262",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "SAVI",
+    "fone": "3027.5305",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "SEEPT",
+    "fone": "3027.4432",
+    "cat": "ADMINISTRAÇÃO"
+  },
+  {
+    "setor": "SERVIÇOS DE APOIO",
+    "fone": "3027.4700",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – 1º PISO (PSIQUIATRIA)",
+    "fone": "3027.5309",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – 2º PISO",
+    "fone": "3027.5239",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – 3º PISO",
+    "fone": "3027.4701",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – 4º PISO",
+    "fone": "3027.5325",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – PS ADULTO",
+    "fone": "3027.5198",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "SERVIÇO SOCIAL – UIR/UAVC/PO – ALTA COMPLEXIDADE",
+    "fone": "3027.5244",
+    "cat": "SERVIÇO SOCIAL"
+  },
+  {
+    "setor": "TERAPIA TRANSFUSIONAL",
+    "fone": "3027.5303",
+    "cat": "HEMOCENTRO"
+  },
+  {
+    "setor": "TRANSPORTE",
+    "fone": "3027.5260",
+    "cat": "APOIO"
+  },
+  {
+    "setor": "UTI ADULTO – 1º PISO",
+    "fone": "3027.4678",
+    "cat": "UTI"
+  },
+  {
+    "setor": "UTI ADULTO – 2º PISO",
+    "fone": "3027.5293",
+    "cat": "UTI"
+  },
+  {
+    "setor": "UTI ADULTO – ACOLHIMENTO",
+    "fone": "3027.4408",
+    "cat": "UTI"
+  },
+  {
+    "setor": "UTI PEDIÁTRICA",
+    "fone": "3027.5295",
+    "cat": "UTI"
+  },
+  {
+    "setor": "VIGILANTES (EXCLUSIVO PARA ACIONAR O SERVIÇO)",
+    "fone": "3027.5474",
+    "cat": "VIGILANTES"
+  }
+]
