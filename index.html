@@ -125,7 +125,32 @@
   /* TOAST */
   .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(80px);background:#0f172a;color:white;padding:12px 18px;border-radius:999px;font-size:.88rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;transition:.35s cubic-bezier(.34,1.56,.64,1);z-index:99;display:flex;align-items:center;gap:8px}
   .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
-  footer{text-align:center;color:#94a3b8;font-size:.78rem;padding:10px 20px 28px}
+  /* admin */
+  .adm-btn{position:fixed;bottom:18px;right:18px;width:52px;height:52px;border-radius:50%;background:#0f172a;color:white;border:none;box-shadow:0 8px 24px rgba(0,0,0,.3);cursor:pointer;font-size:18px;display:grid;place-items:center;z-index:90}
+  .adm-btn:hover{transform:scale(1.06)}
+  .overlay{position:fixed;inset:0;background:rgba(15,23,42,.55);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;z-index:95;padding:16px}
+  .overlay.open{display:flex}
+  .modal{background:white;border-radius:20px;width:100%;max-width:560px;max-height:90vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .modal-head{padding:18px 20px 14px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:white;border-radius:20px 20px 0 0}
+  .modal-head h3{font-size:1.05rem;font-weight:800}
+  .modal-body{padding:16px 20px;display:flex;flex-direction:column;gap:12px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field label{font-size:.78rem;font-weight:700;color:#334155;text-transform:uppercase;letter-spacing:.04em}
+  .field input,.field select{border:1px solid var(--border);border-radius:12px;padding:10px 12px;font-size:.95rem;outline:none}
+  .field input:focus,.field select:focus{border-color:#0e7490;box-shadow:0 0 0 3px rgba(14,116,144,.12)}
+  .btn{border:none;border-radius:12px;padding:10px 16px;font-weight:700;cursor:pointer}
+  .btn-primary{background:var(--primary);color:white}
+  .btn-ghost{background:#f1f5f9;color:#334155;border:1px solid var(--border)}
+  .btn-danger{background:#dc2626;color:white}
+  .btn-sm{padding:6px 10px;font-size:.78rem;border-radius:9px}
+  .adm-list{max-height:46vh;overflow:auto;border:1px solid var(--border);border-radius:12px}
+  .adm-row{display:flex;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid #f1f5f9}
+  .adm-row:last-child{border:none}
+  .adm-row-info{flex:1;min-width:0}
+  .adm-row-info b{font-size:.86rem;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .adm-row-info span{font-size:.78rem;color:var(--muted)}
+  .login-box{display:flex;flex-direction:column;gap:10px}
+  .hint{font-size:.75rem;color:var(--muted);background:#f8fafc;border:1px dashed #cbd5e1;padding:8px 10px;border-radius:10px}
   @media(max-width:640px){
     .grid{grid-template-columns:1fr}
     .nav{padding:14px}
@@ -166,10 +191,41 @@
   <div id="grid" class="grid"></div>
 </main>
 
+<button class="adm-btn" id="admOpen" title="Administração">☎</button>
+
+<div class="overlay" id="loginOverlay">
+  <div class="modal" style="max-width:380px">
+    <div class="modal-head"><h3>Área ADM</h3><button class="btn btn-ghost btn-sm" onclick="closeLogin()">Fechar</button></div>
+    <div class="modal-body login-box">
+      <div class="field"><label>Senha</label><input id="admPass" type="password" placeholder="Digite a senha"></div>
+      <button class="btn btn-primary" onclick="tryLogin()">Entrar</button>
+      <div class="hint">Acesso restrito. Alterações ficam salvas automaticamente neste navegador.</div>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="admOverlay">
+  <div class="modal">
+    <div class="modal-head"><h3>Gerenciar Ramais</h3><div style="display:flex;gap:8px"><button class="btn btn-ghost btn-sm" onclick="closeAdm()">Fechar</button><button class="btn btn-danger btn-sm" onclick="resetarDados()">Resetar</button></div></div>
+    <div class="modal-body">
+      <div style="background:#f8fafc;border:1px solid var(--border);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+        <b style="font-size:.85rem" id="formTitle">Adicionar ramal</b>
+        <div class="field"><label>Nome do setor</label><input id="fSetor" placeholder="Ex: FARMÁCIA - 5º PISO"></div>
+        <div class="field"><label>Número(s)</label><input id="fFone" placeholder="Ex: 3027.1234 / 3027.1235"></div>
+        <div class="field"><label>Categoria</label><select id="fCat"><option>FARMÁCIA</option><option>INTERNAÇÃO</option><option>UTI</option><option>SERVIÇO SOCIAL</option><option>HEMOCENTRO</option><option>IMAGENOLOGIA</option><option>PS ADULTO</option><option>ALA PEDIÁTRICA</option><option>ADMINISTRAÇÃO</option><option>AMBULATÓRIO</option><option>ONCOLOGIA</option><option>CENTRO CIRÚRGICO</option><option>LABORATÓRIO</option><option>RECEPÇÃO</option><option>APOIO</option><option>ENGENHARIA</option><option>MANUTENÇÃO</option><option>NIR</option><option>RH</option><option>OUTRO</option></select></div>
+        <div style="display:flex;gap:8px"><button class="btn btn-primary" id="btnSalvar" onclick="salvarForm()">Adicionar</button><button class="btn btn-ghost" id="btnCancelar" onclick="cancelarEdicao()" style="display:none">Cancelar</button></div>
+      </div>
+      <input id="admBusca" placeholder="Filtrar na lista..." style="border:1px solid var(--border);border-radius:12px;padding:10px 12px;font-size:.9rem;outline:none">
+      <div class="adm-list" id="admLista"></div>
+      <div class="hint">Salvar é automático (localStorage). Para que todos vejam, exporte e publique no GitHub Pages.</div>
+    </div>
+  </div>
+</div>
+
 <div class="toast" id="toast">Número copiado!</div>
 
 <script>
-const dados = [
+const DADOS_PADRAO = [
   {setor:"ACOLHIMENTO CLASSIFICAÇÃO DE RISCO - ALA PEDIÁTRICA", fone:"3027.5219", cat:"ALA PEDIÁTRICA"},
   {setor:"AMBULATÓRIO DE PEDIATRIA", fone:"3027.5256", cat:"ALA PEDIÁTRICA"},
   {setor:"CIRURGIA ELETIVA - PEDIATRIA", fone:"3027.5320", cat:"ALA PEDIÁTRICA"},
@@ -345,6 +401,15 @@ const dados = [
 ];
 
 function getIcon(cat){ return "☎"; }
+const STORAGE_KEY="ramaishgp_dados_v1";
+const SENHA_ADM="456258";
+let dados;
+try{
+  const salvo=localStorage.getItem(STORAGE_KEY);
+  dados = salvo ? JSON.parse(salvo) : DADOS_PADRAO.slice();
+  if(!Array.isArray(dados) || dados.length===0) dados=DADOS_PADRAO.slice();
+}catch(e){ dados=DADOS_PADRAO.slice(); }
+function persistir(){ localStorage.setItem(STORAGE_KEY, JSON.stringify(dados)); }
 
 const grid=document.getElementById('grid');
 const q=document.getElementById('q');
@@ -419,6 +484,71 @@ document.querySelectorAll('.chip').forEach(c=>{
     render();
   });
 });
+
+// ADM
+const admOpen=document.getElementById('admOpen');
+const loginOverlay=document.getElementById('loginOverlay');
+const admOverlay=document.getElementById('admOverlay');
+let editIndex=-1;
+admOpen.addEventListener('click', ()=>{ loginOverlay.classList.add('open'); setTimeout(()=>document.getElementById('admPass').focus(),100); });
+function closeLogin(){ loginOverlay.classList.remove('open'); document.getElementById('admPass').value=''; }
+function tryLogin(){
+  const v=document.getElementById('admPass').value;
+  if(v===SENHA_ADM){ closeLogin(); abrirAdm(); } else { showToast('Senha incorreta'); }
+}
+document.getElementById('admPass').addEventListener('keydown', e=>{ if(e.key==='Enter') tryLogin(); });
+function abrirAdm(){ admOverlay.classList.add('open'); renderAdmLista(); }
+function closeAdm(){ admOverlay.classList.remove('open'); cancelarEdicao(); }
+loginOverlay.addEventListener('click', e=>{ if(e.target===loginOverlay) closeLogin(); });
+admOverlay.addEventListener('click', e=>{ if(e.target===admOverlay) closeAdm(); });
+function renderAdmLista(){
+  const filtro=(document.getElementById('admBusca').value||'').trim().toLowerCase();
+  const lista=document.getElementById('admLista');
+  const filtrados=dados.map((d,i)=>({d,i})).filter(x=> !filtro || (x.d.setor+' '+x.d.fone+' '+x.d.cat).toLowerCase().includes(filtro));
+  lista.innerHTML = filtrados.map(x=>`<div class="adm-row"><div class="adm-row-info"><b>${x.d.setor}</b><span>${x.d.fone} • ${x.d.cat}</span></div><button class="btn btn-ghost btn-sm" onclick="editar(${x.i})">Alterar</button><button class="btn btn-danger btn-sm" onclick="remover(${x.i})">Remover</button></div>`).join('') || '<div style="padding:14px;text-align:center;color:var(--muted)">Nenhum ramal</div>';
+}
+document.getElementById('admBusca').addEventListener('input', renderAdmLista);
+function salvarForm(){
+  const setor=document.getElementById('fSetor').value.trim();
+  const fone=document.getElementById('fFone').value.trim();
+  const cat=document.getElementById('fCat').value.trim();
+  if(!setor || !fone){ showToast('Preencha setor e número'); return; }
+  if(editIndex>=0){ dados[editIndex]={setor,fone,cat}; showToast('Alterado com sucesso'); }
+  else { dados.unshift({setor,fone,cat}); showToast('Adicionado com sucesso'); }
+  persistir(); render(); renderAdmLista(); cancelarEdicao();
+}
+function editar(idx){
+  editIndex=idx;
+  const d=dados[idx];
+  document.getElementById('fSetor').value=d.setor;
+  document.getElementById('fFone').value=d.fone;
+  document.getElementById('fCat').value=d.cat;
+  document.getElementById('formTitle').textContent='Alterar ramal';
+  document.getElementById('btnSalvar').textContent='Salvar alteração';
+  document.getElementById('btnCancelar').style.display='inline-block';
+  document.getElementById('fSetor').focus();
+}
+function cancelarEdicao(){
+  editIndex=-1;
+  document.getElementById('fSetor').value='';
+  document.getElementById('fFone').value='';
+  document.getElementById('formTitle').textContent='Adicionar ramal';
+  document.getElementById('btnSalvar').textContent='Adicionar';
+  document.getElementById('btnCancelar').style.display='none';
+}
+function remover(idx){
+  if(!confirm('Remover "'+dados[idx].setor+'" ?')) return;
+  dados.splice(idx,1);
+  persistir(); render(); renderAdmLista(); showToast('Removido');
+  if(editIndex===idx) cancelarEdicao();
+}
+function resetarDados(){
+  if(!confirm('Resetar todos os ramais para o padrão original?')) return;
+  dados=DADOS_PADRAO.slice();
+  localStorage.removeItem(STORAGE_KEY);
+  persistir(); render(); renderAdmLista(); showToast('Resetado ao padrão');
+}
+
 render();
 </script>
 </body>
